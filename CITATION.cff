@@ -1,0 +1,29 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: Lúmen
+authors:
+  - family-names: Felício Teixeira
+    given-names: Anna Chandra
+  - family-names: Olinda Pomine
+    given-names: David
+  - family-names: Ferreira Soares
+    given-names: Kaio
+  - family-names: de Oliveira Franco
+    given-names: Lucas Gabriel
+  - family-names: Oliveira Costa
+    given-names: Luis Gustavo
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Ribeiro de Souza
+    given-names: Joana Gabriela
+  - name-suffix: Professora
+    affiliation: PUC Minas
+    family-names: Soares de Andrade
+    given-names: Michelle Hanne
+keywords:
+  - energia solar
+  - gerenciamento de obras
+repository-code: https://github.com/ICEI-PUC-Minas-PMGES-TI/pmg-es-2025-2-ti2-3740100-lumen.git
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2025-11-27
